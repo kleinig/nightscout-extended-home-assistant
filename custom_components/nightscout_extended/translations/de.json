@@ -1,0 +1,45 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Nightscout Extended",
+                "description": "Stelle eine Verbindung zu einer Nightscout-Instanz her. Der API-Schlüssel ist optional.",
+                "data": {
+                    "url": "Nightscout-URL",
+                    "api_key": "API-Schlüssel",
+                    "entries_count": "Anzahl der abzurufenden Glukosewerte"
+                }
+            },
+            "reconfigure": {
+                "title": "Nightscout Extended neu konfigurieren",
+                "description": "Ändere die Nightscout-URL, den API-Schlüssel oder den Umfang des Glukoseverlaufs.",
+                "data": {
+                    "url": "Nightscout-URL",
+                    "api_key": "API-Schlüssel",
+                    "entries_count": "Anzahl der abzurufenden Glukosewerte"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "Verbindung zu Nightscout fehlgeschlagen.",
+            "invalid_auth": "Anmeldung fehlgeschlagen. Prüfe den API-Schlüssel.",
+            "invalid_response": "Nightscout hat eine ungültige Antwort zurückgegeben.",
+            "invalid_url": "Gib eine gültige HTTP- oder HTTPS-URL für Nightscout ein."
+        },
+        "abort": {
+            "already_configured": "Diese Nightscout-Instanz ist bereits eingerichtet."
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "Anzeigeeinstellungen",
+                "description": "Wähle die bevorzugten Einheiten für Glukose und Insulinempfindlichkeit. Das Insulin-Kohlenhydrat-Verhältnis (IC / Carb Ratio) wird immer in g/U angegeben.",
+                "data": {
+                    "glucose_unit": "Bevorzugte Glukoseeinheit",
+                    "isf_unit": "Bevorzugte Einheit für die Insulinempfindlichkeit"
+                }
+            }
+        }
+    }
+}
